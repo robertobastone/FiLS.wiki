@@ -5,4 +5,6 @@ FiLS - FIbonacci, Laws and Sunflowers - is a Python script that can sum or print
 
 # The Fibonacci Sequence
 
-"_Qvidam posuit unum par cuniculorum in quodam loco, qui erat undique pariete circundatus, ut sciret, quot ex eo paria germinarentur in uno anno..._", thus the italian mathematician Leonardo Bonacci (_filius Bonacci_ or Fibonacci) poses the most famous problem withing his _Liber Abaci_. 
+"_Qvidam posuit unum par cuniculorum in quodam loco, qui erat undique pariete circundatus, ut sciret, quot ex eo paria germinarentur in uno anno..._", thus the italian mathematician Leonardo Bonacci (_filius Bonacci_ or Fibonacci) poses the most famous problem within his _Liber Abaci_, and, from this problem (I am not going to bore with the details of the problem), the homonymous sequence originates.
+
+The Fibonacci sequence is
